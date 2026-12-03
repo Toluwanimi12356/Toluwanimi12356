@@ -9,19 +9,19 @@ I build useful web products, from the first interface through authentication, AP
 ### Selected work
 
 **[PrepEasier](https://github.com/Toluwanimi12356/PrepEasier-Portfolio)**  
-A university assessment product with authenticated study workflows, timed practice, answer review, and learning resources. Explore the public engineering edition.
+A university study product connecting educational workflows to Korapay-backed assessment access. [Monetization case study](https://github.com/Toluwanimi12356/PrepEasier-Portfolio/blob/main/docs/monetization-case-study.md) · original tested payment-reliability lab.
 
 **[GradReady](https://github.com/Toluwanimi12356/gradready-showcase)**  
-An independent graduation planning product bringing vendor discovery, event information, and useful links together. [Case study](https://github.com/Toluwanimi12356/gradready-showcase) · [Product](https://gradready.com.ng/)
+An independent graduation planning product with vendor discovery, event information, and useful links. Sanitized architecture and responsive interface case study.
 
-**[Ballon d’Or community voting](https://github.com/Toluwanimi12356/ballondor-2026)**  
-Candidate comparison, video-led profiles, and Firestore-backed community ballots.
+**[Request Studio](https://github.com/Toluwanimi12356/product-engineering-lab)**  
+An original authenticated Node/SQLite review desk with versioned decisions, audit history, and a typed accessible React interaction library.
 
-**[Mini Library API](https://github.com/Toluwanimi12356/Mini-Library-API)**  
-A relational REST API for student records, books, borrowing, and returns.
+**[Reviewed Import Workflow](https://github.com/Toluwanimi12356/workflow-automation)**  
+A TypeScript CLI with deterministic dry-run plans, explicit approval, idempotency, bounded retries, and checkpointed recovery.
 
-**Business websites**  
-Responsive service discovery, motion, galleries, and WhatsApp enquiry handoffs. [DexaAfrique](https://github.com/Toluwanimi12356/DexaAfrique-Catering) · [TD-Cutz](https://github.com/Toluwanimi12356/Td-Cutz-Website)
+**[Selected websites](https://github.com/Toluwanimi12356/premium-websites)**  
+An interactive gallery of real frontend work, with responsive previews and engineering decisions. [Ballon d’Or](https://github.com/Toluwanimi12356/ballondor-2026) and [Mini Library API](https://github.com/Toluwanimi12356/Mini-Library-API) provide additional interaction and Python API work.
 
 ### Engineering focus
 
