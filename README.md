@@ -8,13 +8,20 @@ I build useful web products, from the first interface through authentication, AP
 
 ### Selected work
 
-| Project | What I built | Explore |
-| --- | --- | --- |
-| **PrepEasier** | A university assessment product with authenticated study workflows, timed practice, answer review, and learning resources. | [Public engineering edition](https://github.com/Toluwanimi12356/PrepEasier-Portfolio) |
-| **GradReady** | An independent graduation planning product bringing vendor discovery, event information, and useful links together. | [Product](https://gradready.com.ng/) |
-| **Ballon d’Or community voting** | Candidate comparison, video-led profiles, and Firestore-backed community ballots. | [Repository](https://github.com/Toluwanimi12356/ballondor-2026) |
-| **Mini Library API** | A relational REST API for student records, books, borrowing, and returns. | [Repository](https://github.com/Toluwanimi12356/Mini-Library-API) |
-| **Business websites** | Responsive service discovery, motion, galleries, and WhatsApp enquiry handoffs. | [DexaAfrique](https://github.com/Toluwanimi12356/DexaAfrique-Catering) · [TD-Cutz](https://github.com/Toluwanimi12356/Td-Cutz-Website) |
+**[PrepEasier](https://github.com/Toluwanimi12356/PrepEasier-Portfolio)**  
+A university assessment product with authenticated study workflows, timed practice, answer review, and learning resources. Explore the public engineering edition.
+
+**[GradReady](https://github.com/Toluwanimi12356/gradready-showcase)**  
+An independent graduation planning product bringing vendor discovery, event information, and useful links together. [Case study](https://github.com/Toluwanimi12356/gradready-showcase) · [Product](https://gradready.com.ng/)
+
+**[Ballon d’Or community voting](https://github.com/Toluwanimi12356/ballondor-2026)**  
+Candidate comparison, video-led profiles, and Firestore-backed community ballots.
+
+**[Mini Library API](https://github.com/Toluwanimi12356/Mini-Library-API)**  
+A relational REST API for student records, books, borrowing, and returns.
+
+**Business websites**  
+Responsive service discovery, motion, galleries, and WhatsApp enquiry handoffs. [DexaAfrique](https://github.com/Toluwanimi12356/DexaAfrique-Catering) · [TD-Cutz](https://github.com/Toluwanimi12356/Td-Cutz-Website)
 
 ### Engineering focus
 
